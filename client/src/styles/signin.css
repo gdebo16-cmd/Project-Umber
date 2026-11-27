@@ -234,21 +234,26 @@ option {
    footer {
     display: flex;
     position: fixed;
-    top: calc(100svh - 2vh);
+    box-sizing: border-box;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    top: auto;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
     z-index: 10;
-    height: 3vh;
+    height: auto;
+    min-height: 3vh;
     width: 100%;
+    padding: 0 1rem env(safe-area-inset-bottom);
     border-top: var(--tileBorder);
     box-shadow: var(--bs2);
     background-color: var(--bgc-theme);
-    border-radius: 50% 50% 0 0;
+    border-radius: 0;
     overflow: hidden;
 }
 
-.footer-text {
-    display: none;
-    
-   }
 }
 
 @media (min-width: 769px) {
@@ -283,19 +288,24 @@ option {
     footer {
         display: flex;
         position: fixed;
+        box-sizing: border-box;
+        bottom: 0;
+        left: 0;
+        right: 0;
         text-align: center;
         justify-content: center;
         align-items: center;
         font-size: 150%;
         color: var(--txt-color-1);
-        top: calc(100dvh - 8vh);
+        top: auto;
         z-index: 10;
         height: 10vh;
         width: 100%;
+        padding: 0 1rem env(safe-area-inset-bottom);
         border-top: var(--tileBorder);
         box-shadow: var(--bs2);
         background-color: var(--bgc-theme);
-        border-radius: 50% 50% 0 0;
+        border-radius: 0;
         overflow: hidden;
     }
 
